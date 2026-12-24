@@ -278,4 +278,66 @@ body.no-scroll {
   position: fixed;
   width: 100%;
   overflow: hidden;
-  }
+}
+
+/* ===== Кнопка новогодней игры на главной ===== */
+.game-button {
+  display: block;
+  width: 100%;
+  max-width: 280px;
+  margin: -18px 0 6px;   /* минус подтягивает кнопку к логотипу, чтобы страница не растягивалась */
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.game-button:active {
+  transform: scale(0.96);
+}
+
+.game-button img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Временный вид кнопки, пока нет арта */
+.game-button--text {
+  padding: 8px 14px;
+  border-radius: 18px;
+  background-color: #ffffff;
+  color: #5b2b4a;
+  font-family: 'Comfortaa', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* ===== Страница игры ===== */
+.game-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.game-frame {
+  display: block;
+  border: 0;
+  border-radius: 14px;
+  height: auto;
+  aspect-ratio: 720 / 1164;
+  /* игра целиком помещается в экран по высоте */
+  width: min(100%, calc((100vh - 150px) * 720 / 1164));
+  width: min(100%, calc((100dvh - 150px) * 720 / 1164));
+}
+
+.game-credit {
+  font-family: 'Comfortaa', sans-serif;
+  font-size: 11px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.game-credit a {
+  color: inherit;
+}
